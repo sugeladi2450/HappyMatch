@@ -1,0 +1,20 @@
+# Build directory
+build/
+
+# Qt Creator files
+CMakeLists.txt.user*
+CMakeLists.txt.user
+
+# Compiled files
+*.exe
+*.obj
+*.o
+*.a
+*.lib
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
